@@ -1,121 +1,216 @@
-# 👋 Hi, I'm Ankit Pathe
+<!-- ===================================================== -->
+<!-- ANKIT PATHE | PROFESSIONAL GITHUB PROFILE README -->
+<!-- ===================================================== -->
 
-### UI Engineer · Creative Technologist · AI-Powered Product Developer
+<div align="center">
 
-**Building intelligent digital products through engineering, design, and innovation.**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0F172A&height=190&section=header&text=ANKIT%20PATHE&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=ENGINEERING%20DIGITAL%20EXPERIENCES&descSize=15&descAlignY=65&animation=fadeIn" width="100%" />
 
-I am a UI Engineer and Graphic Designer with **4+ years of experience** combining frontend engineering, visual design, and modern AI-powered workflows to build meaningful digital experiences.
+<h3>UI Engineer · Frontend Developer · Creative Technologist</h3>
 
-My work sits at the intersection of **technology, creativity, and product thinking** — from scalable web applications and enterprise dashboards to brand identities and AI-integrated solutions.
+<p>
+Building thoughtful interfaces, scalable applications, and digital products.
+</p>
+
+<p>
+<a href="mailto:ankit.pathe15@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-2563EB?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/ankitpathe">
+<img src="https://img.shields.io/badge/GITHUB-ankitpathe-1F2937?style=flat-square&logo=github&logoColor=white" />
+</a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=ankitpathe&label=PROFILE%20VIEWS&color=64748b&style=flat-square" />
+
+</div>
 
 ---
 
-## 🚀 About Me
+## About
 
-- 💻 4+ years of experience across UI engineering, graphic design, and digital product development.
-- ⚡ Building modern, responsive, and scalable web applications.
-- 🤖 Exploring AI integrations and intelligent development workflows.
-- 🎨 Experienced in brand identity, visual systems, typography, and UI/UX design.
-- 🏗️ Interested in SaaS platforms, ERP systems, dashboards, and business applications.
-- 🌱 Currently exploring advanced Next.js architecture, application performance, and AI-powered products.
-- 💬 Ask me about React, Next.js, TypeScript, UI architecture, design systems, and AI integrations.
-- 📫 Reach me at: **ankit.pathe15@gmail.com**
+I'm Ankit Pathe, a UI Engineer and Creative Technologist with **4+ years of experience** working across frontend engineering, digital product development, and visual design.
+
+I enjoy turning complex requirements into clean, intuitive, and maintainable interfaces.
+
+My approach combines engineering discipline with a strong understanding of visual systems — focusing on usability, performance, consistency, and the overall product experience.
+
+I have worked on business applications, ERP interfaces, administrative systems, and brand-focused digital experiences.
+
+**What I focus on:**
+
+- Building scalable frontend applications and reusable component systems.
+- Developing complex dashboards and business management interfaces.
+- Implementing responsive layouts and consistent design systems.
+- Integrating APIs and backend services into frontend applications.
+- Exploring AI integrations and practical AI-powered workflows.
+- Bridging visual design with real-world software engineering.
 
 ---
 
-## 🧠 Core Expertise
+## Engineering Focus
 
-| Area | Expertise |
+| Domain | Focus |
 |---|---|
-| Frontend Engineering | React.js, Next.js, TypeScript |
-| UI Engineering | Responsive Interfaces, Component Architecture |
-| Styling & Systems | Tailwind CSS, CSS, Design Systems |
-| Backend & Integration | Node.js, REST APIs, Firebase |
-| AI & Innovation | AI API Integration, AI-assisted Workflows |
-| Product Development | SaaS, ERP, Admin Dashboards |
-| Visual Design | Brand Identity, Graphic Design, UI/UX |
+| Frontend Architecture | React, Next.js, TypeScript |
+| Interface Engineering | Component systems, responsive UI |
+| Application Development | SaaS, ERP, Admin Platforms |
+| API Integration | REST APIs, Firebase |
+| UI/UX Engineering | Design systems, accessibility |
+| Creative Technology | Brand identity, visual communication |
+| AI Integration | AI APIs, intelligent workflows |
 
 ---
 
-## 🛠️ Technology Stack
+## Selected Work
 
-**Frontend Development**
+A selection of products and engineering work I have contributed to.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<!-- Replace project links with actual public repository URLs.
+     For private projects, use a public case-study page if available. -->
 
-**Backend & Database**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### 01. Moliaan Retail ERP
 
-**Design & Creative Tools**
+A retail-focused business management platform designed to streamline store operations and provide a unified digital experience.
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+**Focus areas**
+- Retail management interfaces
+- Business dashboards
+- Operational workflows
+- UI engineering
 
-**Development Tools**
+**Project:** Private / Proprietary
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+</td>
+<td width="50%" valign="top">
+
+### 02. PharmaCore ERP
+
+An enterprise-oriented pharmacy management interface focused on structured workflows and administrative operations.
+
+**Focus areas**
+- Enterprise UI development
+- Dashboard interfaces
+- Role-based administration
+- Responsive layouts
+
+**Project:** Private / Proprietary
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. Admin & Permission Systems
+
+Administrative interfaces focused on user management, role configuration, and permission-based access workflows.
+
+**Focus areas**
+- Role management
+- Permission interfaces
+- User administration
+- Component architecture
+
+**Project:** Add repository link
+
+</td>
+<td width="50%" valign="top">
+
+### 04. AI-Powered Web Experiences
+
+Exploring practical AI integrations to improve digital product functionality and development workflows.
+
+**Focus areas**
+- AI API integration
+- Frontend experiences
+- Intelligent workflows
+- Product experimentation
+
+**Project:** Add repository link
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 💼 Featured Projects
+## Technology & Tools
 
-I believe in building products that solve real problems.
+<div align="left">
 
-<!-- Replace these placeholders with your actual project links -->
+**Core Development**
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| **Moliaan Retail ERP** | Retail management and business operations platform | React, TypeScript |
-| **PharmaCore ERP** | Pharmacy-focused enterprise management interface | React, TypeScript |
-| **Admin Dashboard Systems** | Role-based administration and management interfaces | React, Next.js |
-| **AI-Powered Web Experiences** | Intelligent web applications with AI integrations | React, APIs |
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" />
 
----
+**Backend & Infrastructure**
 
-## 📊 GitHub Analytics
+<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mongodb,mysql,git,github" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ankitpathe&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitpathe&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+**Design & Creative**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ankitpathe&theme=tokyonight&hide_border=true" width="70%" />
-</p>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,blender" />
+
+**Development Environment**
+
+<img src="https://skillicons.dev/icons?i=vscode,postman,npm" />
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## GitHub Activity
 
-<p align="left">
-  <a href="mailto:ankit.pathe15@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/ankitpathe">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitpathe&bg_color=0d1117&color=94a3b8&line=3b82f6&point=60a5fa&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ankitpathe&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=cbd5e1&icon_color=60a5fa&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitpathe&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=cbd5e1" />
+
+</div>
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ankitpathe&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" />
+
+</div>
 
 ---
 
-<p align="center">
-  <i>"Great products are built where engineering precision meets creative thinking."</i>
-</p>
+## Currently Exploring
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+- Advanced Next.js application architecture.
+- Frontend performance and scalable component design.
+- AI integration in real-world applications.
+- Better engineering workflows and maintainable codebases.
+
+---
+
+## Let's Connect
+
+I'm always interested in meaningful engineering conversations, interesting product ideas, and opportunities to build useful digital experiences.
+
+<div align="center">
+
+<a href="mailto:ankit.pathe15@gmail.com">
+<img src="https://img.shields.io/badge/Let's%20Talk-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/ankitpathe">
+<img src="https://img.shields.io/badge/Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Engineering with purpose. Designing with intent. Building for impact.**
+
+</div>
