@@ -408,7 +408,7 @@ def render_fish_tank_svg(data: dict[str, Any]) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate 3D contribution city and fish tank SVGs.")
-    parser.add_argument("--username", default=os.getenv("GITHUB_REPOSITORY_OWNER", "ankitpathe"))
+    parser.add_argument("--username", default=os.getenv("GITHUB_REPOSITORY_OWNER", "ankit-pathe"))
     parser.add_argument("--demo", action="store_true", help="Force demo data without calling GitHub API")
     args = parser.parse_args()
 
