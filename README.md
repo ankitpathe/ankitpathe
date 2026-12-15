@@ -166,21 +166,11 @@ Exploring practical AI integrations to improve digital product functionality and
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitpathe&bg_color=0d1117&color=94a3b8&line=3b82f6&point=60a5fa&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="./profile/year-in-code.svg" alt="Ankit Pathe 3D Isometric Contribution City" />
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ankitpathe&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=cbd5e1&icon_color=60a5fa&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitpathe&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=cbd5e1" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ankitpathe&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" />
+<img width="100%" src="./profile/fish-tank.svg" alt="Ankit Pathe Contribution Fish Tank" />
 
 </div>
 
@@ -195,7 +185,7 @@ Exploring practical AI integrations to improve digital product functionality and
 
 ---
 
-## Let's Connect
+## Let's Connect 
 
 I'm always interested in meaningful engineering conversations, interesting product ideas, and opportunities to build useful digital experiences.
 
