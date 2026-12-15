@@ -185,7 +185,7 @@ Exploring practical AI integrations to improve digital product functionality and
 
 ---
 
-## Let's Connect
+## Let's Connect 
 
 I'm always interested in meaningful engineering conversations, interesting product ideas, and opportunities to build useful digital experiences.
 
