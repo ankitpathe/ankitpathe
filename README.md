@@ -21,16 +21,16 @@
 
 ---
 
-## `~/about`
+## `~/professional-summary`
 
-I'm **Ankit Pathe**, a **UI Engineer** and **Creative Technologist** with **4+ years of experience** bridging visual design systems with production frontend architecture.
+**UI Engineer & Creative Technologist** with **4+ years of hands-on experience** designing and building production-grade web applications, design systems, and enterprise interfaces.
 
-I turn complex product requirements—across **enterprise ERPs, SaaS dashboards, and AI-powered interfaces**—into clean, accessible, and high-performing web experiences.
+I specialize in translating complex business logic—across **retail & healthcare ERPs, SaaS platforms, and role-based admin consoles**—into fast, accessible, and visually cohesive user interfaces. My work sits at the intersection of **design precision and frontend engineering**: strong component architecture, predictable state management, clean API integration, and pixel-accurate Figma-to-code execution.
 
-- **Design Systems & Component Libraries:** Reusable, accessible UI primitives built for consistency and speed.
-- **Complex Interface Engineering:** Data-dense ERP workflows, role-based admin consoles, and responsive layouts.
-- **Frontend Architecture:** Scalable React, Next.js, and TypeScript applications backed by clean API integrations.
-- **AI-Powered Workflows:** Practical AI integrations that elevate usability and developer productivity.
+- **Design-to-Code Ownership:** End-to-end UI delivery from wireframes and design tokens to production React/Next.js code.
+- **Enterprise & SaaS UX:** High-density data tables, multi-step operational flows, and RBAC permission interfaces built for daily use.
+- **Performance & Maintainability:** Modular component systems, clean TypeScript contracts, and responsive layouts across devices.
+- **AI-Enhanced Workflows:** Practical integration of LLM APIs and AI tooling into modern web products.
 
 ---
 
@@ -102,11 +102,22 @@ Integrating modern AI APIs into responsive web interfaces to streamline user and
 
 ---
 
-## `~/stack`
+## `~/stack` & Detailed Skills
 
 <div align="center">
   <img src="./profile/stack.svg" alt="Technology and Design Stack" width="100%" />
 </div>
+
+<br/>
+
+| Skill Category | Technologies & Competencies |
+| :--- | :--- |
+| **Frontend Engineering** | `React` · `Next.js` · `TypeScript` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Tailwind CSS` |
+| **UI / UX & Design Systems** | Component Architecture · Design Tokens · Responsive & Adaptive Layouts · WCAG Accessibility · Micro-interactions · Figma-to-Code |
+| **Product & Domain Systems** | Enterprise ERP Interfaces · SaaS Dashboards · Role-Based Access Control (RBAC) · Admin Consoles · Data-Dense Workflows |
+| **Backend & Data Integration** | `Node.js` · `Express.js` · `REST APIs` · `Firebase` · `MongoDB` · `MySQL` |
+| **Design & Creative Suite** | `Figma` · `Adobe Photoshop` · `Adobe Illustrator` · `Blender` · Brand Identity & Visual Systems |
+| **Tooling, DevOps & AI** | `Git` · `GitHub` · `GitHub Actions` · `VS Code` · `Postman` · `npm` · AI API Integrations |
 
 ---
 
