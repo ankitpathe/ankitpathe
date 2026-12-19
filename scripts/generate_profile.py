@@ -407,7 +407,7 @@ def render_fish_tank_svg(data: dict[str, Any]) -> str:
 
 
 def render_header_svg(username: str) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="Ankit Pathe - Full-Stack Developer and Applied AI/ML Engineer">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="Ankit Pathe - AI/ML Engineer | Generative AI | RAG Pipelines | Python | FastAPI | Full-Stack Development">
   <defs>
     <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b101b"/>
@@ -441,12 +441,12 @@ def render_header_svg(username: str) -> str:
   <text x="728" y="111" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">AI</text>
 
   <!-- Terminal prompt -->
-  <text x="36" y="44" fill="#64748b" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">~ $ whoami --role="fullstack-ai-ml"</text>
+  <text x="36" y="44" fill="#64748b" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">~ $ whoami --role="ai-ml-engineer"</text>
 
   <!-- Name & Title -->
   <text x="36" y="92" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-0.5" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">Ankit Pathe</text>
-  <text x="36" y="122" fill="#e2e8f0" font-size="15.5" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">Full-Stack Developer  |  Applied AI/ML Engineer</text>
-  <text x="36" y="145" fill="#94a3b8" font-size="12.5" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">RAG Pipelines · Generative AI · Machine Learning · Python · Enterprise Applications</text>
+  <text x="36" y="122" fill="#e2e8f0" font-size="15.5" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">AI/ML Engineer  |  Generative AI  |  RAG Pipelines</text>
+  <text x="36" y="145" fill="#94a3b8" font-size="12.5" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">Python · FastAPI · Full-Stack Development · Enterprise Applications</text>
 
   <!-- Pills -->
   <rect x="36" y="164" width="128" height="26" rx="13" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
@@ -454,7 +454,7 @@ def render_header_svg(username: str) -> str:
 
   <rect x="174" y="164" width="184" height="26" rx="13" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.4"/>
   <circle cx="190" cy="177" r="3.5" fill="#4ade80"/>
-  <text x="272" y="181" fill="#86efac" font-size="11" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">full-stack + applied ai</text>
+  <text x="272" y="181" fill="#86efac" font-size="11" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">ai/ml + full-stack</text>
 </svg>
 """
 

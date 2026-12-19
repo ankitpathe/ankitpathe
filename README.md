@@ -1,10 +1,10 @@
-<!-- ================================================================= -->
-<!-- ANKIT PATHE | FULL-STACK DEVELOPER & APPLIED AI/ML ENGINEER       -->
-<!-- ================================================================= -->
+<!-- ======================================================================= -->
+<!-- ANKIT PATHE | AI/ML ENGINEER & FULL-STACK DEVELOPER                     -->
+<!-- ======================================================================= -->
 
 <div align="center">
 
-<img src="./profile/header.svg" alt="Ankit Pathe — Full-Stack Developer | Applied AI/ML Engineer" width="100%" />
+<img src="./profile/header.svg" alt="Ankit Pathe — AI/ML Engineer | Generative AI | RAG Pipelines | Python | FastAPI | Full-Stack Development" width="100%" />
 
 <br/><br/>
 
@@ -23,10 +23,9 @@
 
 ## About
 
-**Full-Stack Developer | Applied AI/ML Engineer**  
-<sub>RAG Pipelines · Generative AI · Machine Learning · Python · Enterprise Applications</sub>
+**AI/ML Engineer | Generative AI | RAG Pipelines | Python | FastAPI | Full-Stack Development**
 
-I am a Full-Stack Developer with a strong foundation in frontend engineering and **4+ years of experience** building web applications, design systems, and enterprise ERP interfaces.
+I am an **AI/ML Engineer with a strong Full-Stack foundation** and **4+ years of experience** building web applications, design systems, and enterprise ERP interfaces.
 
 Alongside my Full-Stack and UI engineering background, I am actively building applied AI/ML systems—focusing on **Retrieval-Augmented Generation (RAG)**, **vector search with access control**, **LLM-grounded workflows**, and **machine learning microservices** integrated into full-stack business applications.
 
