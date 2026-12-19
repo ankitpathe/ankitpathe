@@ -407,7 +407,7 @@ def render_fish_tank_svg(data: dict[str, Any]) -> str:
 
 
 def render_header_svg(username: str) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" role="img" aria-label="Ankit Pathe - UI Engineer">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="Ankit Pathe - Full-Stack Developer and Applied AI/ML Engineer">
   <defs>
     <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b101b"/>
@@ -423,52 +423,58 @@ def render_header_svg(username: str) -> str:
       <stop offset="100%" stop-color="#0b101b" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="840" height="210" rx="16" fill="url(#hdrBg)" stroke="#1e293b" stroke-width="1.2"/>
-  <rect width="840" height="210" rx="16" fill="url(#hdrGlow1)"/>
-  <rect width="840" height="210" rx="16" fill="url(#hdrGlow2)"/>
+  <rect width="840" height="214" rx="16" fill="url(#hdrBg)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect width="840" height="214" rx="16" fill="url(#hdrGlow1)"/>
+  <rect width="840" height="214" rx="16" fill="url(#hdrGlow2)"/>
 
-  <!-- Subtle UI grid ornament on right -->
-  <g opacity="0.22" stroke="#38bdf8" stroke-width="0.8" fill="none">
-    <circle cx="720" cy="105" r="64" stroke-dasharray="4 4"/>
-    <circle cx="720" cy="105" r="40"/>
-    <rect x="698" y="83" width="44" height="44" rx="10" stroke="#a855f7"/>
+  <!-- Subtle vector/node grid ornament on right -->
+  <g opacity="0.24" stroke="#38bdf8" stroke-width="0.9" fill="none">
+    <circle cx="728" cy="107" r="64" stroke-dasharray="4 4"/>
+    <circle cx="728" cy="107" r="40"/>
+    <rect x="706" y="85" width="44" height="44" rx="10" stroke="#a855f7"/>
+    <line x1="688" y1="71" x2="710" y2="93" stroke="#22c55e" stroke-opacity="0.7"/>
+    <line x1="768" y1="143" x2="746" y2="121" stroke="#38bdf8" stroke-opacity="0.7"/>
   </g>
-  <circle cx="720" cy="105" r="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="720" y="109" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">&lt;/&gt;</text>
+  <circle cx="688" cy="71" r="3.5" fill="#22c55e" opacity="0.8"/>
+  <circle cx="768" cy="143" r="3.5" fill="#38bdf8" opacity="0.8"/>
+  <circle cx="728" cy="107" r="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="728" y="111" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">AI</text>
 
   <!-- Terminal prompt -->
-  <text x="36" y="44" fill="#64748b" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">~ $ whoami --role="ui-engineer"</text>
+  <text x="36" y="44" fill="#64748b" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">~ $ whoami --role="fullstack-ai-ml"</text>
 
   <!-- Name & Title -->
   <text x="36" y="92" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-0.5" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">Ankit Pathe</text>
-  <text x="36" y="122" fill="#cbd5e1" font-size="15" font-weight="500" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">UI Engineer  ·  Frontend Architect  ·  Design Systems &amp; Creative Tech</text>
-  <text x="36" y="144" fill="#94a3b8" font-size="12.5" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">Crafting scalable interfaces, ERP platforms, and thoughtful digital experiences (4+ yrs)</text>
+  <text x="36" y="122" fill="#e2e8f0" font-size="15.5" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">Full-Stack Developer  |  Applied AI/ML Engineer</text>
+  <text x="36" y="145" fill="#94a3b8" font-size="12.5" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">RAG Pipelines · Generative AI · Machine Learning · Python · Enterprise Applications</text>
 
   <!-- Pills -->
-  <rect x="36" y="162" width="128" height="26" rx="13" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
-  <text x="100" y="179" fill="#7dd3fc" font-size="11" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">@{username}</text>
+  <rect x="36" y="164" width="128" height="26" rx="13" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="100" y="181" fill="#7dd3fc" font-size="11" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">@{username}</text>
 
-  <rect x="174" y="162" width="164" height="26" rx="13" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.4"/>
-  <circle cx="190" cy="175" r="3.5" fill="#4ade80"/>
-  <text x="262" y="179" fill="#86efac" font-size="11" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">design + engineering</text>
+  <rect x="174" y="164" width="184" height="26" rx="13" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.4"/>
+  <circle cx="190" cy="177" r="3.5" fill="#4ade80"/>
+  <text x="272" y="181" fill="#86efac" font-size="11" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">full-stack + applied ai</text>
 </svg>
 """
 
 
 def render_stack_svg() -> str:
     groups = [
-        ("Core UI &amp; Frontend", [
+        ("AI, ML &amp; RAG", [
+            ("Python", "#3776AB"), ("FastAPI", "#009688"), ("Qdrant", "#DC244C"),
+            ("LangChain", "#22C55E"), ("scikit-learn", "#F7931E"), ("Pandas", "#818CF8"),
+            ("Gemini / OpenAI", "#A855F7"),
+        ]),
+        ("Full-Stack Engineering", [
             ("React", "#61DAFB"), ("Next.js", "#E2E8F0"), ("TypeScript", "#3178C6"),
-            ("JavaScript", "#F7DF1E"), ("Tailwind CSS", "#38BDF8"), ("HTML5", "#E34F26"), ("CSS3", "#1572B6"),
+            ("JavaScript", "#F7DF1E"), ("Node.js", "#5FA04E"), ("Express", "#94A3B8"),
+            ("Prisma", "#CBD5E1"),
         ]),
-        ("Backend &amp; Data", [
-            ("Node.js", "#5FA04E"), ("Express", "#94A3B8"), ("Firebase", "#FFCA28"),
-            ("MongoDB", "#47A248"), ("MySQL", "#4479A1"), ("REST APIs", "#A855F7"),
-        ]),
-        ("Design &amp; Workflow", [
-            ("Figma", "#F24E1E"), ("Photoshop", "#31A8FF"), ("Illustrator", "#FF9A00"),
-            ("Blender", "#F5792A"), ("Git", "#F05032"), ("GitHub", "#E2E8F0"),
-            ("VS Code", "#007ACC"), ("Postman", "#FF6C37"),
+        ("Data &amp; Workflow", [
+            ("SQLite", "#38BDF8"), ("MongoDB", "#47A248"), ("MySQL", "#4479A1"),
+            ("Firebase", "#FFCA28"), ("Socket.io", "#E2E8F0"), ("Tailwind", "#06B6D4"),
+            ("Pytest", "#0A9EDC"), ("Git", "#F05032"),
         ]),
     ]
 
@@ -482,7 +488,7 @@ def render_stack_svg() -> str:
         x_cursor = 28
         pill_y = y_cursor + 10
         for label, color in items:
-            w = max(72, len(label) * 7.4 + 30)
+            w = max(72, len(label) * 7.2 + 28)
             rows_svg.append(
                 f'<rect x="{x_cursor:.1f}" y="{pill_y}" width="{w:.1f}" height="28" rx="8" '
                 f'fill="#111827" stroke="#1f2937" stroke-width="1"/>'
@@ -493,10 +499,10 @@ def render_stack_svg() -> str:
             x_cursor += w + 8
         y_cursor += 58
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-label="Technology and Design Stack">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-label="Full-Stack and Applied AI/ML Technology Stack">
   <rect width="840" height="226" rx="16" fill="#0b101b" stroke="#1e293b" stroke-width="1.2"/>
   <text x="28" y="26" fill="#64748b" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">~/stack</text>
-  <text x="812" y="26" fill="#64748b" font-size="10" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">self-hosted · zero broken icons</text>
+  <text x="812" y="26" fill="#64748b" font-size="10" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">verified from repositories · self-hosted SVGs</text>
   {"".join(rows_svg)}
 </svg>
 """

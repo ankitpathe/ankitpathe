@@ -1,10 +1,10 @@
-<!-- ===================================================== -->
-<!-- ANKIT PATHE | UI ENGINEER & CREATIVE TECHNOLOGIST     -->
-<!-- ===================================================== -->
+<!-- ================================================================= -->
+<!-- ANKIT PATHE | FULL-STACK DEVELOPER & APPLIED AI/ML ENGINEER       -->
+<!-- ================================================================= -->
 
 <div align="center">
 
-<img src="./profile/header.svg" alt="Ankit Pathe — UI Engineer & Creative Technologist" width="100%" />
+<img src="./profile/header.svg" alt="Ankit Pathe — Full-Stack Developer | Applied AI/ML Engineer" width="100%" />
 
 <br/><br/>
 
@@ -21,107 +21,118 @@
 
 ---
 
-## `~/professional-summary`
+## About
 
-**UI Engineer & Creative Technologist** with **4+ years of hands-on experience** designing and building production-grade web applications, design systems, and enterprise interfaces.
+**Full-Stack Developer | Applied AI/ML Engineer**  
+<sub>RAG Pipelines · Generative AI · Machine Learning · Python · Enterprise Applications</sub>
 
-I specialize in translating complex business logic—across **retail & healthcare ERPs, SaaS platforms, and role-based admin consoles**—into fast, accessible, and visually cohesive user interfaces. My work sits at the intersection of **design precision and frontend engineering**: strong component architecture, predictable state management, clean API integration, and pixel-accurate Figma-to-code execution.
+I am a Full-Stack Developer with a strong foundation in frontend engineering and **4+ years of experience** building web applications, design systems, and enterprise ERP interfaces.
 
-- **Design-to-Code Ownership:** End-to-end UI delivery from wireframes and design tokens to production React/Next.js code.
-- **Enterprise & SaaS UX:** High-density data tables, multi-step operational flows, and RBAC permission interfaces built for daily use.
-- **Performance & Maintainability:** Modular component systems, clean TypeScript contracts, and responsive layouts across devices.
-- **AI-Enhanced Workflows:** Practical integration of LLM APIs and AI tooling into modern web products.
+Alongside my Full-Stack and UI engineering background, I am actively building applied AI/ML systems—focusing on **Retrieval-Augmented Generation (RAG)**, **vector search with access control**, **LLM-grounded workflows**, and **machine learning microservices** integrated into full-stack business applications.
+
+My engineering focus is practical and system-oriented: connecting clean React/Next.js interfaces, structured Node.js/FastAPI backends, and reliable data pipelines to deliver maintainable, real-world software.
 
 ---
 
-## `~/engineering-focus`
+## AI/ML & RAG Expertise
 
-| Domain | Core Capabilities |
+Capabilities verified across my public implementations ([`enterprise-rbac-rag`](https://github.com/ankitpathe/enterprise-rbac-rag) and [`HotelERP_AI_ML`](https://github.com/ankitpathe/HotelERP_AI_ML)):
+
+| Area | Implemented Practices & Architecture |
 | :--- | :--- |
-| **UI & Design Systems** | Component libraries, design tokens, WCAG accessibility, micro-interactions |
-| **Frontend Architecture** | React, Next.js, TypeScript, state & performance optimization |
-| **Product Interfaces** | SaaS dashboards, retail & pharma ERPs, RBAC admin portals |
-| **API & Platform** | REST APIs, Firebase, structured data flows |
-| **Creative & Visual Tech** | Figma-to-code fidelity, brand systems, 3D & motion fundamentals |
-| **AI Integration** | LLM APIs, intelligent UI workflows, prompt-driven tooling |
+| **RAG Architecture** | End-to-end PDF document ingestion (`PyMuPDF`), text chunking (`RecursiveCharacterTextSplitter`, 600 chars / 100 overlap), persistent vector indexing, and grounded Q&A |
+| **Embeddings & Vector Search** | Gemini (`gemini-embedding-001`) and OpenAI embeddings stored in Qdrant local persistent collections with cosine similarity search |
+| **Security & RBAC in RAG** | Zero-trust metadata pre-filtering via Qdrant `MatchAny` on `access_level` (`employee`, `hr`, `admin`) *before* vector scoring, plus document lifecycle purging via `FilterSelector` |
+| **Hybrid Retrieval & Re-Ranking** | Candidate oversampling (`max(top_k * 3, 12)`) with weighted re-ranking (`0.75 * vector_score + 0.25 * keyword_overlap`, stopword filtering) |
+| **LLM Integration & Guardrails** | `0.60` similarity threshold short-circuiting unauthorized/out-of-scope queries (0 LLM calls) and `temperature=0.0` structured JSON output (`has_answer`, `answer`, `used_chunk_ids`) for page-level citations |
+| **Machine Learning & Forecasting** | Isolated Python FastAPI ML microservice, `scikit-learn` `RandomForestRegressor`, leakage-free `.shift(1)` lag and rolling features, chronological train/test split, and EDA |
+| **Model Evaluation & Business Logic** | Baseline comparison (`rolling_mean_7` vs. Random Forest using MAE/RMSE), feature importance tracking, and Recipe BOM raw-material shortfall estimation |
 
 ---
 
-## `~/selected-work`
+## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 1. Enterprise RBAC RAG Knowledge Hub
+**Repository:** [github.com/ankitpathe/enterprise-rbac-rag](https://github.com/ankitpathe/enterprise-rbac-rag)
 
-### 01 · Moliaan Retail ERP
-**Retail Operations & Store Management Platform**
+An enterprise document intelligence and Q&A platform that enforces **Zero-Trust Role-Based Access Control (RBAC)** directly at the vector database retrieval layer rather than post-filtering results in application code.
 
-Designed and engineered unified store workflows, inventory views, and operational dashboards.
-
-- `Retail UI Systems` · `Operational Dashboards` · `Workflow UX`
-- **Status:** Private / Proprietary
-
-</td>
-<td width="50%" valign="top">
-
-### 02 · PharmaCore ERP
-**Enterprise Pharmacy Management Interface**
-
-Built structured, high-density enterprise interfaces for administrative control and daily pharmacy operations.
-
-- `Enterprise UI` · `Role-Based Views` · `Responsive Grids`
-- **Status:** Private / Proprietary
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 · Admin & Permission Systems
-**RBAC & User Administration Consoles**
-
-Architected modular user-management, role configuration, and granular permission-matrix interfaces.
-
-- `RBAC Interfaces` · `Component Architecture` · `Access Control`
-- **Status:** Internal / Case Study
-
-</td>
-<td width="50%" valign="top">
-
-### 04 · AI-Powered Web Experiences
-**Intelligent Frontend & Workflow Tooling**
-
-Integrating modern AI APIs into responsive web interfaces to streamline user and developer workflows.
-
-- `AI API Integration` · `Interactive UI` · `Rapid Prototyping`
-- **Status:** Active Exploration
-
-</td>
-</tr>
-</table>
+- **Stack:** Python · FastAPI · Qdrant · PyMuPDF · LangChain Text Splitters · Google Gemini / OpenAI APIs · PyJWT (`HS256`) · Pydantic v2 · React 18 · Vite · Tailwind CSS
+- **Key Engineering Features:**
+  - Tags every ingested PDF chunk with `access_level`, `page`, and `filename` metadata in Qdrant.
+  - Expands the caller's JWT role into permitted tiers and applies a Qdrant `MatchAny` pre-filter before similarity scoring.
+  - Blocks queries with no authorized hits or top cosine score below `0.60` before invoking the LLM.
+  - Re-ranks candidates using a hybrid cosine + keyword overlap formula and returns page-level citations verified via structured JSON output (`GroundedLLMOutput`).
+  - Supports role-gated PDF upload (`POST /api/documents/upload`) and permanent vector deletion (`DELETE /api/documents`).
 
 ---
 
-## `~/stack` & Detailed Skills
+### 2. Pench Hotel & Restaurant ERP with AI/ML
+**Repository:** [github.com/ankitpathe/HotelERP_AI_ML](https://github.com/ankitpathe/HotelERP_AI_ML)
+
+A full-stack, keyboard-first hospitality ERP unifying Front Desk, Reservations, Restaurant POS, Live Kitchen KOT sync, Inventory, and Billing with an isolated **Python FastAPI ML microservice** for dish-level demand forecasting and Recipe BOM intelligence.
+
+- **Stack:** React 18 · Vite · Tailwind CSS · Node.js · Express · Prisma (SQLite) · Socket.io · Zod · Python · FastAPI · `scikit-learn` · Pandas · NumPy · Joblib · Pytest
+- **Key Engineering Features:**
+  - Separates the Node.js/Express ERP backend from the Python FastAPI ML service (`/api/v1/{eda, train, model-info, forecast}`), proxied via `/api/ml/*` with `X-ML-Service-Key` authentication.
+  - Implements a chronological train/test pipeline with leakage-free `.shift(1)` lag and rolling features for `RandomForestRegressor` dish forecasting.
+  - Translates 1–14 day dish portion forecasts into ingredient-level requirements and shortfall alerts using Recipe Bill of Materials (BOM) mappings.
+  - Includes real-time Kitchen KOT updates via Socket.io, RBAC auth, keyboard shortcuts, and a Smart Menu OCR modal.
+- **Data Disclosure:** The current forecasting pipeline trains and evaluates on **reproducible synthetic demo data** (`DEMO_SYNTHETIC`, `synthetic_restaurant_sales.csv`) isolated from the production SQLite database. On that synthetic dataset, `RandomForestRegressor` achieved MAE `3.952` (RMSE `5.167`) vs. `4.562` (RMSE `6.018`) for a 7-day rolling baseline; it is **not** trained on real hotel sales data.
+
+---
+
+### 3. MandiSetu (MandiReturn) — Agri-Logistics Exchange
+**Repository:** [github.com/ankitpathe/MandiSetu](https://github.com/ankitpathe/MandiSetu)
+
+A mobile-first full-stack marketplace connecting farmers, mandi traders, and commercial truck drivers to reduce empty return trips, featuring Hindi/Hinglish voice-to-form posting.
+
+- **Stack:** Next.js 14 (App Router) · TypeScript · Tailwind CSS · Prisma ORM · SQLite · Web Speech API · Lucide React
+- **Key Engineering Features:**
+  - Role-based workflows for Drivers, Vyaparis, and Kisans with searchable route, crop, and vehicle feeds.
+  - Voice input using `webkitSpeechRecognition` paired with a custom Hindi/Hinglish parser to auto-fill origin, destination, vehicle type, and rate fields.
+  - REST API routes for authentication, post creation, and simulated membership pass activation.
+
+---
+
+### Additional Enterprise & Frontend Work
+- **Moliaan Retail ERP** *(Private / Proprietary)* — Retail operations dashboards, inventory views, and responsive UI engineering.
+- **PharmaCore ERP** *(Private / Proprietary)* — Enterprise pharmacy management interfaces, structured operational workflows, and role-based administration.
+- **[naukri](https://github.com/ankitpathe/naukri)** *(Public)* — Lightweight React 19 + Vite frontend application using `react-router-dom` and `lucide-react`.
+
+---
+
+## Technical Expertise
 
 <div align="center">
-  <img src="./profile/stack.svg" alt="Technology and Design Stack" width="100%" />
+  <img src="./profile/stack.svg" alt="Full-Stack and Applied AI/ML Technology Stack" width="100%" />
 </div>
 
 <br/>
 
-| Skill Category | Technologies & Competencies |
+| Category | Verified Technologies |
 | :--- | :--- |
-| **Frontend Engineering** | `React` · `Next.js` · `TypeScript` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Tailwind CSS` |
-| **UI / UX & Design Systems** | Component Architecture · Design Tokens · Responsive & Adaptive Layouts · WCAG Accessibility · Micro-interactions · Figma-to-Code |
-| **Product & Domain Systems** | Enterprise ERP Interfaces · SaaS Dashboards · Role-Based Access Control (RBAC) · Admin Consoles · Data-Dense Workflows |
-| **Backend & Data Integration** | `Node.js` · `Express.js` · `REST APIs` · `Firebase` · `MongoDB` · `MySQL` |
-| **Design & Creative Suite** | `Figma` · `Adobe Photoshop` · `Adobe Illustrator` · `Blender` · Brand Identity & Visual Systems |
-| **Tooling, DevOps & AI** | `Git` · `GitHub` · `GitHub Actions` · `VS Code` · `Postman` · `npm` · AI API Integrations |
+| **Programming Languages** | `Python` · `TypeScript` · `JavaScript (ES6+)` · `HTML5` · `CSS3` |
+| **Frontend Development** | `React` · `Next.js` · `Vite` · `Tailwind CSS` · `React Router` · `Lucide React` · `Axios` · `react-markdown` · Responsive UI & Design Systems |
+| **Backend Development** | `FastAPI` · `Uvicorn` · `Pydantic` · `Node.js` · `Express.js` · `Socket.io` · `REST APIs` · `JWT Auth` · `Zod` · `Prisma ORM` |
+| **AI & Machine Learning** | `scikit-learn` · `RandomForestRegressor` · `Pandas` · `NumPy` · `Joblib` · `XGBoost` *(declared dependency)* · Feature Engineering · Demand Forecasting · Baseline & MAE/RMSE Evaluation |
+| **Generative AI & RAG** | `Qdrant Client` · `LangChain Text Splitters` · `PyMuPDF` · `Google GenAI (Gemini)` · `OpenAI API` · Vector Embeddings · RBAC Pre-Filtering · Hybrid Re-Ranking · Grounded Structured Output |
+| **Databases & Vector DBs** | `Qdrant` (local persistent vector store) · `SQLite` · `MongoDB` · `MySQL` · `Firebase` |
+| **Tools & Workflow** | `Git` · `GitHub` · `GitHub Actions` · `Pytest` · `Playwright Core` · `Postman` · `VS Code` · `npm` · `Figma` · `Photoshop` · `Illustrator` · `Blender` |
 
 ---
 
-## `~/github-activity`
+## Currently Exploring
+
+- Advanced RAG architectures and retrieval evaluation patterns
+- Generative AI applications with reliable grounding and guardrails
+- LLM-powered enterprise workflows and automation
+- Applied machine learning pipelines and model monitoring
+- Full-stack architectures connecting AI microservices with responsive web apps
+
+---
+
+## GitHub Activity
 
 <div align="center">
   <img src="./profile/year-in-code.svg" alt="Ankit Pathe 3D Isometric Contribution City" width="100%" />
@@ -129,31 +140,23 @@ Integrating modern AI APIs into responsive web interfaces to streamline user and
   <img src="./profile/fish-tank.svg" alt="Ankit Pathe Contribution Fish Tank" width="100%" />
 </div>
 
----
-
-## `~/currently-exploring`
-
-- Scalable **Next.js** & **Design System** architectures for multi-product teams
-- **Frontend performance**, bundle optimization, and accessible motion
-- **AI-native UI patterns** and practical developer-experience tooling
+<sub>Contribution graphs are generated from GitHub API data and updated daily via GitHub Actions.</sub>
 
 ---
+
+## Contact
+
+Open to discussions on **Full-Stack Engineering, Applied AI/ML, RAG Systems, and Enterprise Software**.
 
 <div align="center">
 
-### Let's Connect
-
-Always open to conversations around **UI Engineering, Design Systems, and Product Architecture**.
-
 <p>
   <a href="mailto:ankit.pathe15@gmail.com">
-    <img src="https://img.shields.io/badge/Let's%20Talk-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Talk" />
+    <img src="https://img.shields.io/badge/Email-ankit.pathe15%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ankit Pathe" />
   </a>
   <a href="https://github.com/ankitpathe">
-    <img src="https://img.shields.io/badge/Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Work" />
+    <img src="https://img.shields.io/badge/GitHub-github.com%2Fankitpathe-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
 </p>
-
-<sub><strong>Engineering with purpose · Designing with intent · Building for impact</strong></sub>
 
 </div>
