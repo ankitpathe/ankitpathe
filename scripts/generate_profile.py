@@ -508,6 +508,47 @@ def render_stack_svg() -> str:
 """
 
 
+def render_contact_svgs() -> dict[str, str]:
+    """Generate matching dark-panel SVG contact cards for Email, GitHub, and LinkedIn."""
+    email_icon = (
+        '<rect x="16" y="13" width="20" height="16" rx="3" fill="none" stroke="#38bdf8" stroke-width="1.6"/>'
+        '<path d="M16.8 14.8 L26 21.6 L35.2 14.8" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
+    )
+    github_icon = (
+        '<path transform="translate(16,11) scale(0.84)" fill="#e2e8f0" '
+        'd="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 '
+        '0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795 '
+        '.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 '
+        '0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405 '
+        's2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 '
+        '0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57 '
+        'A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>'
+    )
+    linkedin_icon = (
+        '<rect x="16" y="11" width="20" height="20" rx="4" fill="#0a66c2"/>'
+        '<path fill="#ffffff" d="M21.2 27.5h-2.4v-8h2.4v8zm-1.2-9.1c-.8 0-1.4-.6-1.4-1.4s.6-1.4 1.4-1.4 1.4.6 1.4 1.4-.6 1.4-1.4 1.4z'
+        'm12.8 9.1h-2.4v-4.1c0-1-.4-1.7-1.4-1.7-.7 0-1.2.5-1.4 1-.1.2-.1.4-.1.7v4.1h-2.4s0-6.7 0-8h2.4v1.1'
+        'c.3-.5.9-1.3 2.2-1.3 1.6 0 2.9 1.1 2.9 3.4v4.8z"/>'
+    )
+
+    specs = [
+        ("contact-email.svg", 242, "EMAIL", "ankit.pathe15@gmail.com", "#38bdf8", email_icon, "Email Ankit Pathe"),
+        ("contact-github.svg", 190, "GITHUB", "@ankitpathe", "#94a3b8", github_icon, "GitHub Profile"),
+        ("contact-linkedin.svg", 214, "LINKEDIN", "in/ankit-pathe-", "#0a66c2", linkedin_icon, "LinkedIn Profile"),
+    ]
+    out: dict[str, str] = {}
+    for fname, width, eyebrow, label, accent, icon_svg, aria in specs:
+        out[fname] = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="42" viewBox="0 0 {width} 42" role="img" aria-label="{aria}">
+  <rect x="0.6" y="0.6" width="{width - 1.2:.1f}" height="40.8" rx="10" fill="#0d1320" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="8" y="6" width="36" height="30" rx="8" fill="{accent}" fill-opacity="0.12"/>
+  {icon_svg}
+  <text x="52" y="16.5" fill="#64748b" font-size="8.5" font-weight="600" letter-spacing="0.6" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">{eyebrow}</text>
+  <text x="52" y="30" fill="#f1f5f9" font-size="11.5" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif">{label}</text>
+</svg>
+"""
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate 3D contribution city and fish tank SVGs.")
     parser.add_argument("--username", default=os.getenv("GITHUB_REPOSITORY_OWNER", "ankitpathe"))
@@ -529,6 +570,8 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "header.svg").write_text(render_header_svg(data["username"]), encoding="utf-8")
     (OUT_DIR / "stack.svg").write_text(render_stack_svg(), encoding="utf-8")
+    for fname, svg_text in render_contact_svgs().items():
+        (OUT_DIR / fname).write_text(svg_text, encoding="utf-8")
     (OUT_DIR / "year-in-code.svg").write_text(render_city_svg(data), encoding="utf-8")
     (OUT_DIR / "fish-tank.svg").write_text(render_fish_tank_svg(data), encoding="utf-8")
     print(f"Generated SVGs in {OUT_DIR}")

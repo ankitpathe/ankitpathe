@@ -10,10 +10,15 @@
 
 <p>
   <a href="mailto:ankit.pathe15@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ankit.pathe15%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="./profile/contact-email.svg" alt="Email ankit.pathe15@gmail.com" height="42" />
   </a>
+  &nbsp;
   <a href="https://github.com/ankitpathe">
-    <img src="https://img.shields.io/badge/GitHub-@ankitpathe-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="./profile/contact-github.svg" alt="GitHub @ankitpathe" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ankit-pathe-/">
+    <img src="./profile/contact-linkedin.svg" alt="LinkedIn in/ankit-pathe-" height="42" />
   </a>
 </p>
 
@@ -151,10 +156,15 @@ Open to discussions on **Full-Stack Engineering, Applied AI/ML, RAG Systems, and
 
 <p>
   <a href="mailto:ankit.pathe15@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ankit.pathe15%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ankit Pathe" />
+    <img src="./profile/contact-email.svg" alt="Email Ankit Pathe" height="42" />
   </a>
+  &nbsp;
   <a href="https://github.com/ankitpathe">
-    <img src="https://img.shields.io/badge/GitHub-github.com%2Fankitpathe-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+    <img src="./profile/contact-github.svg" alt="GitHub Profile" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ankit-pathe-/">
+    <img src="./profile/contact-linkedin.svg" alt="LinkedIn Profile" height="42" />
   </a>
 </p>
 
